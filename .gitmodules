@@ -1,0 +1,6 @@
+[submodule "ternary-training"]
+	path = ternary-training
+	url = https://github.com/UltDstroyer/ternary-training.git
+[submodule "ternary-recurrence"]
+	path = ternary-recurrence
+	url = https://github.com/UltDstroyer/ternary-recurrence.git
